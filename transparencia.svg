@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Ilustración de transparencia fiscal">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0%" stop-color="#0f766e"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="260" rx="24" fill="url(#g)"/>
+  <rect x="60" y="56" width="280" height="148" rx="18" fill="rgba(255,255,255,0.18)"/>
+  <rect x="88" y="86" width="90" height="16" rx="8" fill="#ecfeff"/>
+  <rect x="88" y="116" width="150" height="16" rx="8" fill="#ccfbf1"/>
+  <rect x="88" y="146" width="120" height="16" rx="8" fill="#ccfbf1"/>
+  <rect x="248" y="92" width="54" height="54" rx="12" fill="#ffffff" />
+  <path d="M262 116h26M275 103v26" stroke="#0f766e" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="274" cy="116" r="8" fill="#14b8a6"/>
+  <text x="88" y="206" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="18">Transparencia fiscal</text>
+</svg>

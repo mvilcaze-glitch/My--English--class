@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Actividad 2 - Presupuesto Público</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <header>
+      <span class="etiqueta">Diseño Web | Simulador Interactivo de Gestión Fiscal</span>
+      <h1>Actividad 2 - Presupuesto Público</h1>
+      <p><strong>Presupuesto Público:</strong> una herramienta de transparencia fiscal para la gestión eficiente de los recursos del Estado.</p>
+      <div class="toolbar">
+        <button id="themeToggle" class="boton boton-secundario" type="button">Modo oscuro</button>
+        <button id="cambiarFrase" class="boton" type="button">Ver idea clave</button>
+      </div>
+      <p id="fraseClave" class="frase-clave">Un presupuesto transparente fortalece la confianza y mejora la toma de decisiones públicas.</p>
+      <img class="hero-illustration" src="images/presupuesto.svg" alt="Ilustración de presupuesto público" />
+      <div class="info-estudiante">
+        <span class="chip">PRESENTADO POR: Felipe Gustavo Chávez Quiroz</span>
+        <span class="chip">CURSO: Diseño Web</span>
+        <span class="chip">PROFESOR: Dr. Jack H. Peralta Cáceres</span>
+      </div>
+    </header>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Introducción</h2>
+        <p>
+          El presupuesto público es el instrumento fundamental mediante el cual los gobiernos planifican,
+          autorizan y ejecutan los gastos e ingresos del Estado. Esta aplicación web busca proporcionar una
+          experiencia educativa completa sobre la importancia de la gestión fiscal transparente y la
+          asignación eficiente de recursos públicos para el desarrollo sostenible de una nación.
+        </p>
+        <p>
+          A través de este portal, exploraremos los componentes clave, objetivos y beneficios de un presupuesto
+          público bien estructurado.
+        </p>
+
+        <div class="nota-interactiva">
+          <button id="toggleInfo" class="boton" type="button">Mostrar por qué importa</button>
+          <p id="infoExtra" class="oculto">
+            Un presupuesto claro permite priorizar servicios esenciales, reducir gastos innecesarios y fortalecer la confianza ciudadana en la gestión estatal.
+          </p>
+        </div>
+      </article>
+
+      <article class="card">
+        <h2>Objetivos de aprendizaje</h2>
+        <ul class="lista">
+          <li><strong>Comprender los fundamentos:</strong> adquirir conocimientos profundos sobre la estructura, componentes y procesos de elaboración del presupuesto público, incluyendo su ciclo presupuestario integral.</li>
+          <li><strong>Promover la transparencia fiscal:</strong> analizar críticamente la inversión pública y desarrollar capacidad para evaluar la eficiencia en la asignación de recursos estatales.</li>
+          <li><strong>Desarrollar competencias digitales:</strong> aplicar habilidades de HTML5 y CSS para crear herramientas informativas que faciliten la comprensión y difusión de información fiscal pública.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Contexto real de Arequipa</h2>
+      <p>En Arequipa, el presupuesto público influye directamente en servicios urbanos, turismo, seguridad y mantenimiento de la ciudad. Selecciona un área clave para ver su impacto.</p>
+      <div class="arequipa-filtros">
+        <button class="sector-btn active" type="button" data-sector="vial">Mantenimiento vial</button>
+        <button class="sector-btn" type="button" data-sector="agua">Agua y saneamiento</button>
+        <button class="sector-btn" type="button" data-sector="turismo">Turismo y cultura</button>
+        <button class="sector-btn" type="button" data-sector="seguridad">Seguridad ciudadana</button>
+      </div>
+      <p id="sectorInfo" class="resultado">El mantenimiento vial mejora la movilidad y reduce costos de reparación en zonas como el Centro Histórico y los accesos urbanos.</p>
+      <div class="mini-pills">
+        <span class="chip">Municipalidad Provincial de Arequipa</span>
+        <span class="chip">Centro Histórico</span>
+        <span class="chip">Servicios públicos</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Simulador interactivo de gestión fiscal</h2>
+      <p>Ajústalos y observa cómo cambia el equilibrio del presupuesto en tiempo real.</p>
+      <div class="simulador-contenedor">
+        <div class="simulador-item">
+          <label for="ingresos">Ingresos previstos <strong id="ingresosValor">100</strong> millones</label>
+          <input id="ingresos" type="range" min="50" max="200" value="100" />
+        </div>
+        <div class="simulador-item">
+          <label for="gastos">Gastos proyectados <strong id="gastosValor">80</strong> millones</label>
+          <input id="gastos" type="range" min="50" max="200" value="80" />
+        </div>
+        <div class="resultado" id="resultado">El simulador mostrará el resultado aquí.</div>
+        <p class="chip">Ahorro estimado: <strong id="ahorroValor">20</strong> millones</p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Galería interactiva de conceptos</h2>
+      <p>Mueve la galería para explorar imágenes relacionadas con el presupuesto público y la transparencia fiscal.</p>
+      <div class="galeria-box">
+        <button id="prevSlide" class="boton" type="button">◀ Anterior</button>
+        <article class="slide-card">
+          <img id="slideImage" src="images/presupuesto.svg" alt="Concepto de presupuesto público" />
+          <h3 id="slideTitle">Presupuesto público</h3>
+          <p id="slideText">Planifica, autoriza y controla el uso de los recursos del Estado.</p>
+        </article>
+        <button id="nextSlide" class="boton" type="button">Siguiente ▶</button>
+      </div>
+      <div class="mini-pills">
+        <span class="chip">Planificación</span>
+        <span class="chip">Control</span>
+        <span class="chip">Transparencia</span>
+      </div>
+    </section>
+
+    <section class="grid grid-3">
+      <article class="card stat-card">
+        <h3>Ingresos previstos</h3>
+        <p class="stat-number" data-target="120">0</p>
+        <p>Millones de soles proyectados para financiar servicios públicos.</p>
+      </article>
+      <article class="card stat-card">
+        <h3>Gastos prioritarios</h3>
+        <p class="stat-number" data-target="95">0</p>
+        <p>Inversión enfocada en educación, salud y desarrollo urbano.</p>
+      </article>
+      <article class="card stat-card">
+        <h3>Índice de transparencia</h3>
+        <p class="stat-number" data-target="88">0</p>
+        <p>Un valor alto refleja mejor acceso y rendición de cuentas.</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>Explora por enfoque</h2>
+      <p>Selecciona un filtro para ver cómo cada tema se relaciona con la gestión pública.</p>
+      <div class="filtros">
+        <button class="filter-btn active" type="button" data-filter="todos">Todos</button>
+        <button class="filter-btn" type="button" data-filter="estructura">Estructura</button>
+        <button class="filter-btn" type="button" data-filter="transparencia">Transparencia</button>
+        <button class="filter-btn" type="button" data-filter="digital">Digital</button>
+      </div>
+      <div class="grid grid-3" id="temasGrid">
+        <article class="tema tema-card" data-categoria="estructura">
+          <span class="numero">01</span>
+          <div>
+            <h3>Estructura del presupuesto</h3>
+            <p>Componentes esenciales: ingresos fiscales, gastos corrientes, inversión pública y servicio de deuda.</p>
+          </div>
+        </article>
+        <article class="tema tema-card" data-categoria="transparencia">
+          <span class="numero">02</span>
+          <div>
+            <h3>Transparencia fiscal</h3>
+            <p>Promover la transparencia fiscal y el análisis crítico de la inversión pública por parte de los estudiantes.</p>
+          </div>
+        </article>
+        <article class="tema tema-card" data-categoria="digital">
+          <span class="numero">03</span>
+          <div>
+            <h3>Competencias digitales</h3>
+            <p>Desarrollar habilidades digitales en HTML5 y CSS para estructurar óptimamente materiales de estudio autogestionados y simuladores de gestión pública.</p>
+          </div>
+        </article>
+      </div>
+      <p id="temaInfo" class="resultado">Haz clic en un tema o usa los filtros para ver más información.</p>
+    </section>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Tu progreso de aprendizaje</h2>
+        <ul class="checklist">
+          <li><label><input class="check-item" type="checkbox" checked /> Comprender la estructura del presupuesto</label></li>
+          <li><label><input class="check-item" type="checkbox" checked /> Analizar la transparencia fiscal</label></li>
+          <li><label><input class="check-item" type="checkbox" /> Aplicar herramientas digitales para explicar el gasto público</label></li>
+        </ul>
+        <div class="barra-progreso"><span id="progressBar"></span></div>
+        <p id="progressText" class="resultado">Progreso: 2 de 3 actividades completadas.</p>
+      </article>
+
+      <article class="card">
+        <h2>Consejo rápido</h2>
+        <p>La participación ciudadana y la revisión periódica del presupuesto ayudan a que los recursos lleguen a los servicios más necesitados.</p>
+        <p class="chip">Tip: compara ingresos y gastos con el simulador para entender el equilibrio fiscal.</p>
+      </article>
+    </section>
+
+    <section class="card">
+      <h2>¿Qué opción conviene más?</h2>
+      <p>Elige una alternativa de gestión fiscal y recibe una recomendación práctica para Arequipa.</p>
+      <div class="opciones-grid">
+        <button class="decision-btn active" type="button" data-option="prioridad">Priorizar inversión en mantenimiento vial</button>
+        <button class="decision-btn" type="button" data-option="transparencia">Fortalecer transparencia y rendición de cuentas</button>
+        <button class="decision-btn" type="button" data-option="social">Mayor apoyo a servicios sociales</button>
+        <button class="decision-btn" type="button" data-option="turismo">Impulsar turismo y cultura</button>
+      </div>
+      <div id="decisionBox" class="resultado">La recomendación aparecerá aquí según la opción que elijas.</div>
+    </section>
+
+    <section class="grid grid-2">
+      <article class="card">
+        <h2>Recurso de referencia</h2>
+        <p>Análisis y Planificación Estratégica del Gasto Público y la Inversión Estatal.</p>
+      </article>
+
+      <article class="card">
+        <h2>Actividad 2 - Comandos Git usados</h2>
+        <pre>1. Inicializar repositorio
+git init
+git add .
+git commit -m "Actividad 2 - Presupuesto Público"
+
+2. Crear rama para presupuesto
+git branch presupuesto-publico
+git checkout presupuesto-publico
+
+3. Fusionar cambios
+git checkout main
+git merge presupuesto-publico</pre>
+      </article>
+    </section>
+
+    <footer>
+      <p>Felipe Gustavo Chávez Quiroz · Curso: Diseño Web | Profesor: Dr. Jack Peralta Cáceres</p>
+      <p>Arequipa - Perú · Mayo 2026</p>
+      <p>Aplicación Interactiva de Presupuesto Público - Todos los derechos reservados © <span id="year"></span></p>
+    </footer>
+  </main>
+</body>
+</html>
